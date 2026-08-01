@@ -1,8 +1,8 @@
 import { createClient } from '@libsql/client'
-import { drizzle } from 'drizzle-orm/libsql'
+import { drizzle, type LibSQLDatabase } from 'drizzle-orm/libsql'
 import * as schema from './schema'
 
-let db: ReturnType<typeof drizzle> | null = null
+let db: LibSQLDatabase<typeof schema> | null = null
 
 export function getDb() {
   if (!db) {

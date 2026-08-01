@@ -2,7 +2,7 @@
 const route = useRoute()
 const id = route.params.id as string
 
-const conversion = ref<{ id: string, htmlOutput: string, createdAt: string } | null>(null)
+const conversion = ref<{ id: string, htmlOutput: string, createdAt: string | null } | null>(null)
 const isLoading = ref(true)
 const error = ref('')
 const activeView = ref<'preview' | 'code'>('preview')
