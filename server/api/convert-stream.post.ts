@@ -47,7 +47,7 @@ export default defineEventHandler(async (event) => {
       throw createError({ statusCode: 500, statusMessage: 'API key not configured' })
     }
 
-    const model = 'moonshotai/kimi-k2.5'
+    const model = config.openrouterModel
 
     // Set up SSE headers
     setHeader(event, 'Content-Type', 'text/event-stream')

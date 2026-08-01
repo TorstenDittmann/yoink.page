@@ -238,7 +238,7 @@ watch(isResultsVisible, (visible) => {
         <p class="hero-subtitle">
           Drop any UI screenshot. Get your copy in seconds.
           <br />
-          <span class="powered-by">Powered by Kimi K2.5 Vision</span>
+          <span class="powered-by">Powered by Kimi K2.7 Code</span>
         </p>
       </div>
     </section>

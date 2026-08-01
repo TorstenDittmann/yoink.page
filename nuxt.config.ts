@@ -12,7 +12,7 @@ export default defineNuxtConfig({
 
   runtimeConfig: {
     openrouterApiKey: process.env.NUXT_OPENROUTER_API_KEY,
-    openrouterModel: process.env.NUXT_OPENROUTER_MODEL,
+    openrouterModel: process.env.NUXT_OPENROUTER_MODEL || 'moonshotai/kimi-k2.7-code',
     tursoUrl: process.env.NUXT_TURSO_URL,
     tursoToken: process.env.NUXT_TURSO_TOKEN,
     arcjetKey: process.env.NUXT_ARCJET_KEY,
