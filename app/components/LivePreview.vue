@@ -1,11 +1,11 @@
 <script setup lang="ts">
 const props = defineProps<{
-  id: string;
-}>();
+  id: string
+}>()
 
 const previewUrl = computed(() => {
-  return `/api/preview/${props.id}`;
-});
+  return `/api/preview/${props.id}`
+})
 </script>
 
 <template>
